@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="edge_sides">
+        <item>右侧</item>
+        <item>左侧</item>
+    </string-array>
+    <string-array name="edge_side_values">
+        <item>right</item>
+        <item>left</item>
+    </string-array>
+</resources>

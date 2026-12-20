@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="onestep_bg">#FF1C1D1F</color>
+    <color name="onestep_surface">#FF2A2C30</color>
+    <color name="onestep_surface_2">#FF33363B</color>
+    <color name="onestep_text_active">#FFFFFFFF</color>
+    <color name="onestep_text_inactive">#FFB0B4BC</color>
+    <color name="onestep_accent">#FF4FA3FF</color>
+    <color name="onestep_accent_pink">#FFFF6B9D</color>
+    <color name="onestep_drop">#FF24262A</color>
+    <color name="onestep_drop_stroke">#FF4CAF50</color>
+    <color name="onestep_drop_fill">#554CAF50</color>
+    <color name="onestep_rail">#D9202225</color>
+    <color name="onestep_topbar">#FF25272B</color>
+    <color name="onestep_slot">#FF2E3136</color>
+    <color name="onestep_divider">#FF3A3D43</color>
+</resources>

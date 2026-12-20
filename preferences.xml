@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/category_appearance">
+        <SwitchPreferenceCompat
+            android:key="dark_theme"
+            android:title="@string/dark_theme"
+            android:defaultValue="true" />
+        <SwitchPreferenceCompat
+            android:key="small_right"
+            android:title="@string/small_right"
+            android:defaultValue="true" />
+        <SwitchPreferenceCompat
+            android:key="immersive"
+            android:title="@string/immersive"
+            android:summary="@string/immersive_desc"
+            android:defaultValue="false" />
+        <EditTextPreference
+            android:key="top_bar_title"
+            android:title="@string/top_bar_title"
+            android:defaultValue="One Step" />
+        <SeekBarPreference
+            android:key="max_small_windows"
+            android:title="@string/max_small_windows"
+            android:min="1"
+            android:max="12"
+            android:defaultValue="4" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/category_gesture">
+        <SwitchPreferenceCompat
+            android:key="edge_bar_enabled"
+            android:title="@string/edge_bar"
+            android:defaultValue="false" />
+        <ListPreference
+            android:key="edge_side"
+            android:title="@string/edge_side"
+            android:entries="@array/edge_sides"
+            android:entryValues="@array/edge_side_values"
+            android:defaultValue="right" />
+        <SeekBarPreference
+            android:key="edge_sensitivity"
+            android:title="@string/edge_sensitivity"
+            android:min="8"
+            android:max="64"
+            android:defaultValue="24" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/category_clipboard">
+        <SwitchPreferenceCompat
+            android:key="clipboard_history"
+            android:title="@string/clipboard_history"
+            android:summary="@string/clipboard_desc"
+            android:defaultValue="false" />
+        <SeekBarPreference
+            android:key="clip_days"
+            android:title="@string/clip_days"
+            android:min="1"
+            android:max="30"
+            android:defaultValue="7" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/category_more">
+        <Preference android:title="@string/frequent_apps">
+            <intent android:targetPackage="com.onestep.panes"
+                android:targetClass="com.onestep.panes.ui.FrequentAppsActivity" />
+        </Preference>
+        <Preference android:title="@string/scenes">
+            <intent android:targetPackage="com.onestep.panes"
+                android:targetClass="com.onestep.panes.ui.SceneListActivity" />
+        </Preference>
+        <Preference android:title="@string/about">
+            <intent android:targetPackage="com.onestep.panes"
+                android:targetClass="com.onestep.panes.ui.AboutActivity" />
+        </Preference>
+    </PreferenceCategory>
+</PreferenceScreen>

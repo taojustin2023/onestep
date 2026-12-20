@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">一步窗格</string>
+    <string name="app_tagline">一个大窗 · 多个小窗</string>
+    <string name="about_body">一步窗格是一款致敬锤子 One Step 的多窗口工具。\n\n通过屏幕边缘悬浮条、侧边栏和分享入口，把图片、文件或文字拖入小窗，在主窗与多个小窗之间快速切换，实现一屏多任务的效率体验。\n\n本应用为开源实现示例，多窗口的真实分屏/悬浮窗能力取决于设备厂商与系统版本（已针对 ColorOS 做适配）。</string>
+
+    <!-- Main / setup -->
+    <string name="setup_title">首次设置</string>
+    <string name="setup_overlay_desc">授予“显示在其他应用上层”权限，以显示边缘悬浮条和侧边栏。</string>
+    <string name="grant_overlay">授予悬浮窗权限</string>
+    <string name="setup_accessibility_desc">开启无障碍服务，以支持分屏切换与跨应用操作（可选但推荐）。</string>
+    <string name="grant_accessibility">开启无障碍服务</string>
+    <string name="already_granted">已获得该权限</string>
+    <string name="need_overlay_first">请先授予悬浮窗权限</string>
+    <string name="permission_status">权限状态：悬浮窗 %1$s · 无障碍 %2$s · 自由窗口 %3$s</string>
+    <string name="open_workbench">打开工作台</string>
+    <string name="coloros_hint">ColorOS 提示：若悬浮条被系统隐藏，请在「设置 → 应用管理 → 一步窗格 → 自启动/悬浮窗」中允许。</string>
+
+    <!-- Workbench top bar -->
+    <string name="top_bar_title_default">工作台</string>
+    <string name="tab_images">近期图片</string>
+    <string name="tab_files">近期文件</string>
+    <string name="tab_clipboard">粘贴板</string>
+    <string name="recent_images">近期图片</string>
+    <string name="no_recent_images">没有近期图片</string>
+    <string name="no_recent_files">没有近期文件</string>
+    <string name="clipboard_empty">粘贴板为空\n复制或剪切过的文字会出现在这里</string>
+    <string name="hide_rail">隐藏侧边栏</string>
+    <string name="add_shortcut">添加快捷方式</string>
+    <string name="exit">退出</string>
+
+    <!-- Slots / drag -->
+    <string name="small_window">小窗 %1$d</string>
+    <string name="open_in_small">在小窗 %1$d 中打开</string>
+    <string name="opened_in_small">已在小窗 %1$d 中打开</string>
+    <string name="slot_empty">该小窗为空</string>
+    <string name="swapped">已与大窗互换</string>
+    <string name="slot_closed">小窗已关闭</string>
+    <string name="pinned">已置顶</string>
+    <string name="swap">互换</string>
+    <string name="pin">置顶</string>
+    <string name="close">关闭</string>
+
+    <!-- Share -->
+    <string name="share_to_pane">分享到窗格</string>
+    <string name="share_empty">没有可分享的内容</string>
+    <string name="open_in_main">在大窗中打开</string>
+    <string name="shared_to_pane">已分享到窗格</string>
+
+    <!-- Frequent apps -->
+    <string name="frequent_apps">常用应用</string>
+    <string name="frequent_apps_hint">勾选最多 20 个应用，它们会显示在一步窗格的侧边栏中。</string>
+    <string name="max_20_apps">最多只能选择 20 个应用</string>
+
+    <!-- Scenes -->
+    <string name="scenes">工作场景</string>
+    <string name="new_scene">新建场景</string>
+    <string name="scene_edit">编辑场景</string>
+    <string name="launch">启动</string>
+    <string name="delete">删除</string>
+    <string name="scene_edit_hint">为场景命名，并选择要一起打开的大窗与小窗应用。</string>
+    <string name="scene_name_hint">场景名称</string>
+    <string name="scene_name_required">请输入场景名称</string>
+    <string name="main_window">大窗应用</string>
+    <string name="small_windows">小窗应用（可留空）</string>
+    <string name="scene_saved">场景已保存</string>
+    <string name="save">保存</string>
+
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="category_appearance">外观</string>
+    <string name="dark_theme">深色主题</string>
+    <string name="small_right">小窗靠右排列</string>
+    <string name="immersive">沉浸模式</string>
+    <string name="immersive_desc">大窗放大时，小窗收起为 Dock 图标</string>
+    <string name="top_bar_title">顶栏标题</string>
+    <string name="max_small_windows">小窗数量上限</string>
+    <string name="category_gesture">手势与边缘</string>
+    <string name="edge_bar">边缘悬浮条</string>
+    <string name="edge_side">悬浮条位置</string>
+    <string name="edge_sensitivity">边缘灵敏度</string>
+    <string name="category_clipboard">剪贴板</string>
+    <string name="clipboard_history">记录剪贴板历史</string>
+    <string name="clipboard_desc">把复制的文字保存在本地，供拖拽分享</string>
+    <string name="clip_days">剪贴板保存天数</string>
+    <string name="category_more">更多</string>
+
+    <!-- Other -->
+    <string name="about">关于</string>
+    <string name="tile_label">一步窗格</string>
+    <string name="frequent_apps_title">常用应用</string>
+</resources>
